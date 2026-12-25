@@ -60,7 +60,7 @@ The script stops if the file isn't the one it was written for. The results here 
 
 - Thirty volunteers aged 19 to 48 followed a script in a lab, with the phone on the waist. Pockets, bags and real life
   will be harder.
-- The strongest setting I tried for logistic regression was the best one, so a stronger one might do better still.
+- The largest C I tried for logistic regression was the best one, so a larger one might do better still.
 - This grew out of university coursework in 2025 that scored two default models on the same nine people. They're new to
   the model, not to me.
 - It uses the 561 features that come with the data, so it says nothing about working from the raw sensors.
