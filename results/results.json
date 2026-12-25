@@ -1,0 +1,192 @@
+{
+  "windows": {
+    "train": 7352,
+    "test": 2947
+  },
+  "people": {
+    "train": 21,
+    "test": 9
+  },
+  "cross_validation": {
+    "Most common activity": {
+      "mean": 0.1912,
+      "lowest": 0.173,
+      "highest": 0.2035
+    },
+    "Random forest, defaults": {
+      "mean": 0.9167,
+      "lowest": 0.862,
+      "highest": 0.9732
+    },
+    "Neural network, defaults": {
+      "mean": 0.9306,
+      "lowest": 0.8754,
+      "highest": 0.9788
+    },
+    "Random forest, 2% of features a split": {
+      "mean": 0.9231,
+      "lowest": 0.8655,
+      "highest": 0.9746
+    },
+    "Random forest, 10% of features a split": {
+      "mean": 0.9089,
+      "lowest": 0.8458,
+      "highest": 0.9689
+    },
+    "Neural network, alpha 1": {
+      "mean": 0.9289,
+      "lowest": 0.8775,
+      "highest": 0.9831
+    },
+    "Neural network, alpha 10": {
+      "mean": 0.9236,
+      "lowest": 0.8514,
+      "highest": 0.9838
+    },
+    "Logistic regression, C 0.001": {
+      "mean": 0.914,
+      "lowest": 0.8366,
+      "highest": 0.9739
+    },
+    "Logistic regression, C 0.01": {
+      "mean": 0.9295,
+      "lowest": 0.8648,
+      "highest": 0.9817
+    },
+    "Logistic regression, C 0.1": {
+      "mean": 0.9348,
+      "lowest": 0.8796,
+      "highest": 0.9809
+    },
+    "Support vector machine, C 1": {
+      "mean": 0.9231,
+      "lowest": 0.8592,
+      "highest": 0.9824
+    },
+    "Support vector machine, C 10": {
+      "mean": 0.9241,
+      "lowest": 0.8669,
+      "highest": 0.9809
+    }
+  },
+  "chosen": "Logistic regression, C 0.1",
+  "test": {
+    "Logistic regression, C 0.1": {
+      "accuracy": 0.9498,
+      "right": 2799,
+      "windows": 2947,
+      "range_95": [
+        0.9137,
+        0.9765
+      ],
+      "macro_f1": 0.95
+    },
+    "Most common activity": {
+      "accuracy": 0.1822,
+      "right": 537,
+      "windows": 2947,
+      "range_95": [
+        0.1745,
+        0.1891
+      ],
+      "macro_f1": 0.0514
+    },
+    "Random forest, defaults": {
+      "accuracy": 0.9257,
+      "right": 2728,
+      "windows": 2947,
+      "range_95": [
+        0.8925,
+        0.9549
+      ],
+      "macro_f1": 0.9241
+    },
+    "Neural network, defaults": {
+      "accuracy": 0.9511,
+      "right": 2803,
+      "windows": 2947,
+      "range_95": [
+        0.9217,
+        0.9746
+      ],
+      "macro_f1": 0.9509
+    }
+  },
+  "leak": {
+    "Random forest, defaults": {
+      "mixed": 0.9816,
+      "by_person": 0.9167
+    },
+    "Neural network, defaults": {
+      "mixed": 0.9857,
+      "by_person": 0.9306
+    },
+    "Logistic regression, C 0.1": {
+      "mixed": 0.9825,
+      "by_person": 0.9348
+    }
+  },
+  "errors": 148,
+  "sitting_standing_errors": 77,
+  "per_person": {
+    "2": 0.9834,
+    "4": 0.9558,
+    "9": 0.8958,
+    "10": 0.8265,
+    "12": 0.9531,
+    "13": 0.9878,
+    "18": 0.9698,
+    "20": 0.952,
+    "24": 0.9974
+  },
+  "confusion": [
+    [
+      493,
+      0,
+      3,
+      0,
+      0,
+      0
+    ],
+    [
+      24,
+      446,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      7,
+      19,
+      394,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      3,
+      0,
+      430,
+      58,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      19,
+      513,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      14,
+      523
+    ]
+  ]
+}

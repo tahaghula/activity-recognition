@@ -2,7 +2,7 @@ name: Analyse
 on:
   push:
     branches: [main]
-    paths: [analyse.py, requirements.txt, .github/workflows/analyse.yml]
+    paths: [requirements.txt]
   workflow_dispatch:
 permissions:
   contents: read

@@ -1,7 +1,7 @@
 """Can a phone tell what a person it has never met is doing?
 
 Reads the UCI smartphone data, compares models with cross-validation that keeps each person in one fold, then scores the
-chosen model once on nine people who were held back. Writes results/results.json and the charts.
+chosen model and three reference models on nine people who were held back. Writes results/results.json and the charts.
 """
 import argparse
 import hashlib
