@@ -17,7 +17,14 @@ def problems(readme: str, r: dict) -> list[str]:
     chosen, leak = r["test"][r["chosen"]], r["leak"].values()
     low, high = chosen["range_95"]
     people = r["per_person"].values()
+    neural, best = r["test"]["Neural network, defaults"], r["chosen"]
+    more = {4: "four"}.get(neural["right"] - r["test"][best]["right"], "?")
     expected = [
+        f"About {chosen['accuracy']:.0%} of the time",
+        f"that way score about {min(m['mixed'] for m in leak):.0%}",
+        f"Three models score about {min(m['mixed'] for m in leak):.0%} when people are mixed",
+        f"The neural network did {more} readings better",
+        f"each of the nine people runs from {min(people):.0%} to nearly 100%",
         f"{chosen['right']:,} of {chosen['windows']:,} readings",
         f"from {low:.0%} to {high:.0%}",
         f"score {min(m['by_person'] for m in leak):.0%} to {max(m['by_person'] for m in leak):.0%}".replace("% to", " to"),

@@ -1,8 +1,8 @@
 # How it was measured
 
 Run on 25 December 2026 on GitHub's Linux machine, from [this workflow](../.github/workflows/analyse.yml), with the versions in
-[requirements.txt](../requirements.txt). Every number in the README comes from [results.json](../results/results.json).
-[check_readme.py](../check_readme.py) compares the two on every push.
+[requirements.txt](../requirements.txt). The scores in the README come from [results.json](../results/results.json).
+[check_readme.py](../check_readme.py) compares the main ones on every pull request.
 
 ## Steps
 
