@@ -6,13 +6,13 @@ question is how well that works for a person the model has never met.
 **About 95% of the time: 2,799 of 2,947 readings from nine new people.** With only nine people the real figure could
 reasonably be anywhere from 91% to 98%.
 
-![Every model scores about 98% when people are mixed across folds, and 92 to 94% on new people](results/leak.png)
+![Three models score about 98% when people are mixed across folds, and 92 to 94% on new people](results/leak.png)
 
 ## The trap
 
 This data has about 340 readings from each person. If you shuffle them all together, the model is tested on people it
-has already learned, and every model here scores about 98%. Keep each person in one fold and the same models score 92 to
-94%. That gap of about 5 points is the model recognising the person, not the activity.
+has already learned, and the three models I tried that way score about 98%. Keep each person in one fold and the same three
+score 92 to 94%. That gap of about 5 points is the model recognising the person, not the activity.
 
 ## What I compared
 
