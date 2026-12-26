@@ -6,13 +6,13 @@ question is how well that works for a person the model has never met.
 **About 95% of the time: 2,799 of 2,947 readings from nine new people.** With only nine people the real figure could
 reasonably be anywhere from 91% to 98%.
 
-![Three models score about 98% when people are mixed across folds, and 92 to 94% on new people](results/leak.png)
+![Three models score about 98% when people are mixed across folds, and 92 to 93% on new people](results/leak.png)
 
 ## The trap
 
 This data has about 340 readings from each person. If you shuffle them all together, the model is tested on people it
 has already learned, and the three models I tried that way score about 98%. Keep each person in one fold and the same three
-score 92 to 94%. That gap of about 5 points is the model recognising the person, not the activity.
+score 92 to 93%. That gap of 5 to 6 points is the model recognising the person, not the activity.
 
 ## What I compared
 
@@ -55,6 +55,8 @@ python analyse.py
 
 The script stops if the file isn't the one it was written for. The results here came from the
 [GitHub Actions run](.github/workflows/analyse.yml) in this repository, not from my own machine.
+
+[How it was measured](docs/how-it-was-measured.md) goes through it step by step, with what isn't measured.
 
 ## Limits
 
